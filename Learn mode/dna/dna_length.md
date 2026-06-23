@@ -1,0 +1,4 @@
+DNA(Deoxyribo Nucleic acid) is the information molecule,it consists of biological information that makes each species unique.DNA along with the instructions it contains is passed on from parent to offspring during reproduction
+DNA's double helix structure is one of the features that defines the molecule ,it imparts certain chemical and physical properties that are responsible for the biological function of dna
+DNA molecules are polymers ,polymers are large molecules made my repeated linking of smaller molecules called monomers .DNA monomers are called nucleotides.Each nucleotide consists of a sugar group +phosphate group + nitrogeneous base.
+Adenine,Guanine,Cytosine,Thymine are the four nucleotides
